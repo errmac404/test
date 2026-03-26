@@ -17,7 +17,7 @@ app.get('/', async (req, res) => {
     
     res.send(`
       <h1>Привет из Coolify! 🚀</h1>
-      <p>Связь с PostgreSQL успешно установлена. Изменения применены!!k!!!</p>
+      <p>Связь с PostgreSQL успешно установлена. Изменения применены!!2k!!!</p>
       <p>Время на сервере БД: <b>${result.rows[0].time}</b></p>
     `);
   } catch (err) {
